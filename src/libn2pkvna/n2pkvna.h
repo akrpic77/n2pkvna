@@ -110,6 +110,19 @@ extern int n2pkvna_set_reference_frequency(n2pkvna_t *vnap, double frequency);
 /* n2pkvna_free_config_vector: free a device vector */
 extern void n2pkvna_free_config_vector(n2pkvna_config_t **ncpp);
 
+/*
+ * Measurement parameters.  They can be changed at any time between scans.
+ *   n2pkvna_adc_mode:    LTC2440 speed/resolution byte sent with each
+ *                        conversion; the default 0x47 is OSR 4096
+ *   n2pkvna_hold_delay1: delay between a phase step of the LO and the
+ *                        ADC conversion (s), default 62e-6
+ *   n2pkvna_hold_delay2: delay between a frequency step and the ADC
+ *                        conversion (s), default 250e-6
+ */
+extern int n2pkvna_adc_mode;
+extern double n2pkvna_hold_delay1;
+extern double n2pkvna_hold_delay2;
+
 /* n2pkvna_scan: scan frequency range and measure */
 extern int n2pkvna_scan(n2pkvna_t *vnap, double f0, double ff,
 	unsigned int n, bool linear, double *frequency_vector,

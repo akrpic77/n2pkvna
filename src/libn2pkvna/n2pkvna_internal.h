@@ -36,10 +36,10 @@
 #define WRITE_ENDPOINT		0x02
 #define READ_ENDPOINT		0x86
 #define USB_TIMEOUT		2000		/* ms */
-#define ADC_MODE		0x47
+#define ADC_MODE		n2pkvna_adc_mode
 #define HOLD_DELAY0		10e-3		/* 1st measurement (s) */
-#define HOLD_DELAY1		62e-6		/* same frequency (s) */
-#define HOLD_DELAY2		250e-6		/* new frequency (s) */
+#define HOLD_DELAY1		n2pkvna_hold_delay1 /* same frequency (s) */
+#define HOLD_DELAY2		n2pkvna_hold_delay2 /* new frequency (s) */
 #define SWITCH_DELAY		0.25		/* s */
 
 #define SQRT2	1.41421356237309504880168872420969807856967187537694

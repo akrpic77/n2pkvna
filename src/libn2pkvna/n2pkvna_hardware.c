@@ -34,6 +34,13 @@
 #include "n2pkvna_internal.h"
 
 /*
+ * Measurement parameters (see n2pkvna.h)
+ */
+int n2pkvna_adc_mode = 0x47;
+double n2pkvna_hold_delay1 = 62e-6;
+double n2pkvna_hold_delay2 = 250e-6;
+
+/*
  * _n2pkvna_decode_ltc2440: convert LTC2440 ADC result to voltage
  *   @vnap: n2pkvna handle
  *   @ucp: four byte big-endian code from LTC2240
